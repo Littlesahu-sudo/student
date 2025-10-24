@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.table{
+    width: 40%;
+    height: 200vh;
+    background-color:lightblue;
+    /* text-align: center; */
+    border: 2px solid black;
+    margin: auto;
+}
+form{
+    margin-top: 2%;
+}
+h2{
+    font-size: 30px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    text-align: center;
+}
+label{
+    font-size:25px;
+    font-family: sans-serif;
+    padding: 30px 80px;
+}
+input{
+    padding: 10px 80px;
+    margin-left: 20%;
+}
+
+input::placeholder{
+    font-size: 18px;
+}
+
+button{
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 17px;
+    margin-left: 10%;
+    background-color: rgb(4, 153, 202);
+    color: white;
+    border: none;
+}
+select{
+    padding: 10px 80px;
+    font-size: 18px;
+    border: 1px solid black;
+    display: grid;
+    grid-row:(1,1fr);
+    
+}
+textarea{
+    padding: 60px 10%;
+}
